@@ -12,6 +12,7 @@ https://drive.google.com/file/d/0B4xxzJmRUuZ-WFlmNkRIR1FDeEU/view?usp=sharing
 
 Vendor Login page
 
+https://drive.google.com/file/d/0B4xxzJmRUuZ-Z0xZYnkzcEdQZ2M/view?usp=sharing
 
 User Offers page
 
