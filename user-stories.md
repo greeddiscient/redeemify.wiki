@@ -1,3 +1,21 @@
+**Iteration 2**
+Feature: Vendor Landing Page
+As a vendor
+So that I can see my Redeemify usage status
+I want to see my history and number of codes remaining and used
+
+Feature: Vendor Upload
+As a vendor
+So that I can have codes in the database
+I want to upload my codes
+
+Feature: User View Offer
+As a user
+So that I can redeem my offers
+I want to see my code, instructions and expiration date of my offers
+
+
+
 Story 1 - Make New Account (make_new_account.feature)
 
 As a user
@@ -94,7 +112,6 @@ As a vendor
 So I can withdraw my promo codes
 
 I want to have a button on the history list to withdraw a set of my promo codes
-
 
 
 
